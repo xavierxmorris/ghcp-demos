@@ -1,12 +1,13 @@
 # GHCP Demo Suite
 
-Twenty-two focused demos and labs (00–21) showcasing **GitHub Copilot** across its key surfaces —
+Twenty-three focused demos and labs (00–22) showcasing **GitHub Copilot** across its key surfaces —
 from comment-driven completions, through the autonomous coding agent, out to MCP
 servers, hosted agents on Microsoft Foundry, mainframe modernisation, CI modernization,
 enterprise AI Credit cost controls, service-owned agent orchestration, cross-platform identity,
 an issue-opened cloud-agent proof, a 30-minute enterprise governance/usage/security briefing,
-and an agent-driven .NET Framework to .NET 10 upgrade with an executable behaviour contract.
-Demos 00–14 and 16–21 have self-contained repos; demo 15 is an operator guide in
+an agent-driven .NET Framework to .NET 10 upgrade with an executable behaviour contract,
+and an agentic SDLC control tower that orchestrates and governs cloud agents.
+Demos 00–14 and 16–22 have self-contained repos; demo 15 is an operator guide in
 this index. Choose a learning path rather than assuming every participant needs
 to complete the entire sequence.
 
@@ -34,6 +35,7 @@ to complete the entire sequence.
 | 19 | ⭐⭐⭐   | [`ghcp-demo-19-issue-to-cloud-agent`](https://github.com/xavierxmorris/ghcp-demo-19-issue-to-cloud-agent) | **Issue to cloud agent, then enterprise design** — verified synthetic issue/PR path, runnable offline trust-lane/admission rehearsal, durable duplicate protection, and a detailed design-and-why walkthrough |
 | 20 | ⭐⭐⭐⭐ | [`ghcp-demo-20-copilot-governance-usage-security`](https://github.com/xavierxmorris/ghcp-demo-20-copilot-governance-usage-security) | **Enterprise Governance, Usage & Security (30-min demo)** — multi-org policy conflicts, Oct 22 default-feature cutover, Usage Metrics NDJSON & adoption cohorts, two-rule budgets, content-exclusion boundaries, and 30 discovery questions |
 | 21 | ⭐⭐⭐ | [`ghcp-demo-21-modernize-dotnet-tax-app`](https://github.com/xavierxmorris/ghcp-demo-21-modernize-dotnet-tax-app) | **Upgrade a .NET Framework app with the Copilot upgrade agent, then prove it** — a runnable rebuild of the dotnet team's video: an ASP.NET MVC 5 Tax App goes to .NET 10 in VS Code, and a golden master, an HTTP contract and a seeded-regression self-test show whether behaviour survived |
+| 22 | ⭐⭐⭐⭐ | [`ghcp-demo-22-agentic-sdlc-control-tower`](https://github.com/xavierxmorris/ghcp-demo-22-agentic-sdlc-control-tower) | **Agentic SDLC control tower** — spec to issues to Copilot cloud agent, an `AGENTS.md` harness with specialist agents and guardrails that block a seeded bad PR, MCP code graph / memory / Foundry IQ knowledge, identity routing, and a control tower joining runs, gates and `agent_session_id` audit events |
 
 🔒 = repo is **private** and requires access. Private materials are not
 automatically approved for redistribution.
@@ -72,6 +74,7 @@ baseline expectations, run-mode differences, and session preparation.
 | Governed agent identity | 18 | Reproduce an Entra-to-GitHub operation broker, explain its design, and distinguish local evidence from live authority |
 | Issue-driven cloud-agent proof | 19 | Trace a real issue/task/PR, then rehearse enterprise admission, isolated lane plans and durable replay without cloud resources |
 | Agent-driven framework upgrade | 21 | Run the Copilot upgrade agent on a legacy .NET Framework app, then prove the business behaviour survived with a golden master and an HTTP contract, and see what drift looks like |
+| Orchestrated, governed cloud agents | 22 | Turn a spec into agent-ready issues, start cloud agents from a desktop, label or schedule, gate every PR with a harness, give agents code-graph/knowledge/memory context over MCP, and explain who each run acted as |
 
 Demo **00** is the odd one out on purpose: it's aimed at business analysts and
 product owners rather than developers, and it needs no toolchain at all.
@@ -202,6 +205,7 @@ issue-to-cloud-agent interaction before building broader migration automation.
 | 18    | PowerShell 7.4+ and .NET SDK 10.0.401 or a compatible servicing patch for local checks; Copilot CLI only for optional authoring. Infrastructure gate: Azure CLI/Bicep and Checkov 3.3.19. Live: isolated Azure subscription resources, authorised Entra administrator grants, GitHub App approval, private bootstrap access and budget; no cloud credentials needed locally. |
 | 19    | Python 3.11+ (including its standard-library SQLite) and optional PowerShell 7+ for preview/enterprise rehearsal; no packages or network. Live: personal synthetic repo, eligible Copilot user, GitHub CLI, main-only secret environment, short-lived repository-scoped user token, explicit one-task consent and Actions/AI-credit budget. |
 | 20    | Python 3.11+ (standard library only), PowerShell 7+ for `go.ps1`, and a browser for `docs\demo-console.html`. Optional read-only `-Live` check requires `gh` and enterprise metrics permission. |
+| 22    | Python 3.11+ and PowerShell 7+ offline (standard library only); browser for the control tower page. Live: `gh` with an OAuth login (`gh agent-task` rejects a `GH_TOKEN` PAT), Copilot cloud agent enabled, AI credits and Actions minutes; optional `az` login for a free-tier Foundry IQ knowledge base. Native automations need a private or internal copy. |
 | 21    | Windows 10/11 (the legacy half is .NET Framework 4.8), .NET SDK 10, PowerShell 7+, Git and VS Code. Optional Python 3 for the golden-master reproducibility check. `go.ps1 -Check` needs NuGet access once. The live agent run needs the GitHub Copilot upgrade extension (`ms-dotnettools.upgrade-agent`) and a Copilot plan; that run is a UI step and is not machine-verified. |
 
 Access and service guidance was reviewed **7 September 2026** against
@@ -229,7 +233,9 @@ The video it rebuilds predates the deprecation of the Modernize .NET agent in fa
 of GitHub Copilot upgrade; its README separates machine-verified checks, the
 prebaked .NET 10 reference and the UI steps that nobody here has machine-verified.
 The Demo 15 source review is documentation validation, not a live check of
-GB18030-Action. AI Credit usage can incur real charges; do not lower production
+GB18030-Action. Demo 22's GitHub cloud agent, automation, MCP, audit and Foundry IQ sources were
+retrieved **7 December 2026** with GitHub CLI **2.103.3**; its verification log records a live Foundry IQ
+MCP retrieval, spec-to-issues run, seeded-PR block and cloud agent session. AI Credit usage can incur real charges; do not lower production
 defaults or consume credits merely to demonstrate a threshold.
 
 ## The setup these demos were built with
