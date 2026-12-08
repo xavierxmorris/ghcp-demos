@@ -41,7 +41,7 @@ publish their guide files. Demo 15 is tracked and published with this index.
 | 19 | [Issue to cloud agent and enterprise design](https://github.com/xavierxmorris/ghcp-demo-19-issue-to-cloud-agent/blob/main/WORKSHOP.md) | 45-60 min; optional 20-30 min enterprise track | Observed work-order/task evidence plus offline admission, trust-lane rationale, durable replay and negative cases |
 | 20 | [Enterprise governance, usage, and security](https://github.com/xavierxmorris/ghcp-demo-20-copilot-governance-usage-security/blob/main/WORKSHOP.md) | 30 min presenter / 60 min lab | Multi-org policy resolution, 28-day cohort & DAU reconciliation, two-rule budget evaluation, and content-exclusion boundary design |
 | 21 | [Agent upgrade, then prove it (run sheet)](https://github.com/xavierxmorris/ghcp-demo-21-modernize-dotnet-tax-app/blob/main/RUN-SHEET.md) | 30 min presenter; 60–90 min with a live agent run | A rehearsed upgrade run, a `-Compare` verdict, and a classification of any failing contract check as regression or deliberate change |
-| 22 | [Agentic SDLC control tower (run sheet)](https://github.com/xavierxmorris/ghcp-demo-22-agentic-sdlc-control-tower/blob/main/RUN-SHEET.md) | 60 min presenter; add 45 min pre-flight the day before | A dependency-ordered issue set, a blocked seeded PR with quoted findings, one observed cloud agent session joined to its identity and gates, and a stated knowledge-scoping decision |
+| 22 | [Agentic SDLC on GitHub (run sheet)](https://github.com/xavierxmorris/ghcp-demo-22-agentic-sdlc-control-tower/blob/main/RUN-SHEET.md) | 40 min presenter + 5 min buffer; ≈50 min pre-flight the day before | Concept sub-issues with context bundles, an agent prototype and build whose session logs show MCP context calls, a blocked seeded PR, a reviewer-approved deployment, and one run's data view |
 
 ## Choose a session
 
@@ -58,7 +58,7 @@ publish their guide files. Demo 15 is tracked and published with this index.
 | Governed agent identity, 60-90 minutes | 18 | Live provisioning, customer data, credential exports, production permissions and any attempt to bypass admin consent |
 | Issue-trigger proof, 45-60 minutes | 19 | Broad user-token exports, enterprise source, automatic merge, complex conversion and repeated paid tasks |
 | Agent-driven framework upgrade, 30 min to 90 min | 21 | Bypass Approvals outside the disposable workspace, presenting the prebaked reference as agent output, and any claim the repository did not run |
-| Agentic SDLC orchestration and governance, 60 minutes | 22 | Real customer data, automatic merge or deployment, unbudgeted fan-out of paid sessions, and claiming per-user permission trimming through a shared agent credential |
+| Agentic SDLC on GitHub, 40–45 minutes | 22 | Real customer data, automatic merge or deployment, unbudgeted fan-out of paid sessions, and claiming per-user permission trimming through a shared agent credential |
 
 Do not compress all twenty into a single "hands-on" session. A room can watch
 many demos; participants need time to inspect and challenge a smaller number.
@@ -157,7 +157,7 @@ reports and use new output directories.
 | 18 | Hardened broker has 177 recorded tests; fresh local/hosted gates are reproducible. The original live setup is blocked at Entra admin grants; this clone contains no deployment state |
 | 19 | Preview makes no API calls; enterprise mode reserves synthetic work locally and executes no lane; the separate live path creates the real issue/task/PR, never migration acceptance |
 | 21 | `go.ps1 -Check` is the only machine claim. The Copilot upgrade agent, its confirmation questions, `assessment.md`/`plan.md`/`tasks.md`, Keep/Undo, the dashboard and F5 under the debugger are UI steps. `modern/` is a hand-built reference, not agent output; the legacy app runs through a dev-only in-process host, not IIS |
-| 22 | `go.ps1 -Check` and CI prove the offline contracts. Runs, audit events, teams and knowledge are synthetic; the control tower is a joined view, not a GitHub feature. Live issues, the seeded-PR block, a cloud agent session and Foundry IQ MCP retrieval were observed on 7 Dec 2026 and must be re-run, not assumed |
+| 22 | `go.ps1 -Check` and CI prove the offline contracts. Teams, knowledge and fixture runs are synthetic; the knowledge graph is built from files in git; the control tower is a joined view, not a GitHub feature. Live agent sessions, Agentic Workflow runs, the seeded-PR block and the gated deployment were observed on 8 Dec 2026 and must be re-run, not assumed |
 
 An expected failure is a teaching artifact. An environment failure is a setup
 problem. An unexpected regression is a defect. Do not conflate them to improve
@@ -183,7 +183,7 @@ enough to infer behavior across the suite.
 | 18 `-Check` / `-Verify` / `-Live` | File preflight / application and offline contracts / interactive Copilot authoring with a planning prompt, not deployment; no bypass flags added, but inherited CLI permissions still apply |
 | 19 `-Check` / normal / `-Enterprise` / `-Live -AcceptLiveRun` | Offline contracts / request preview / local admission and lane-plan rehearsal / real unassigned issue creation, which can trigger paid cloud work after setup |
 | 21 `-Check` / `-Run` / `-Reset` / `-Compare` / `-DriftDemo` / `-Live` | Full verification (about five minutes) / start the legacy or modern site / create a throwaway git workspace and open VS Code / judge an upgraded app by build, tests and HTTP contract / seed regressions into a scratch copy / guided run with pauses. No flag runs the Copilot agent for you |
-| 22 `-Check` / `-Segment n` / `-PublishIssues` / `-SeedPr` / `-Dispatch` / `-Foundry` / `-ResetLive` | Offline contracts / one presenter segment / real issues / a real PR from a `demo/*` branch / a paid cloud agent session / live Foundry IQ query / close demo PRs. Offline segments never call GitHub or Azure |
+| 22 `-Check` / `-Segment n` / `-Concept` / `-Prototype` / `-Build` / `-SeedPr` / `-Approve` / `-LiveTower` / `-ResetLive` | Offline contracts / one segment / concept issue that starts an Agentic Workflow / paid `prototyper` or `implementer` sessions / a real PR from a `demo/*` branch / approve the waiting Pages deployment / tower from GitHub APIs / close demo PRs and stale deploys. Offline segments never call GitHub |
 
 Prefer normal interactive approval for new agent-driven work. A new folder,
 source hash comparison, or an instruction saying "do not touch" is not a
